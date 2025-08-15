@@ -1,0 +1,76 @@
+{
+  "portfolio": [
+    {
+      "id": 1,
+      "title": "E-commerce Platform",
+      "description": "A full-stack e-commerce solution with user authentication, payment processing, and admin dashboard.",
+      "category": "full-stack",
+      "technologies": ["React", "Node.js", "MongoDB", "Stripe"],
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "githubUrl": "https://github.com/example/ecommerce-platform",
+      "liveUrl": "https://example-ecommerce.com",
+      "featured": true,
+      "tags": ["React", "Node.js", "MongoDB", "E-commerce", "Stripe"]
+    },
+    {
+      "id": 2,
+      "title": "Task Management App",
+      "description": "A collaborative task management application with real-time updates and team collaboration features.",
+      "category": "frontend",
+      "technologies": ["Vue.js", "Express", "PostgreSQL", "Socket.io"],
+      "imageUrl": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "githubUrl": "https://github.com/example/task-manager",
+      "liveUrl": "https://example-tasks.com",
+      "featured": true,
+      "tags": ["Vue.js", "Express", "PostgreSQL", "Socket.io", "Real-time"]
+    },
+    {
+      "id": 3,
+      "title": "Real Estate Dashboard",
+      "description": "A comprehensive dashboard for real estate management with advanced analytics and reporting.",
+      "category": "full-stack",
+      "technologies": ["Next.js", "TypeScript", "Prisma", "Chart.js"],
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "githubUrl": "https://github.com/example/real-estate-dashboard",
+      "liveUrl": "https://example-realestate.com",
+      "featured": false,
+      "tags": ["Next.js", "TypeScript", "Prisma", "Chart.js", "Analytics"]
+    },
+    {
+      "id": 4,
+      "title": "Social Media Analytics",
+      "description": "Analytics dashboard for social media metrics with data visualization and reporting features.",
+      "category": "frontend",
+      "technologies": ["React", "D3.js", "Python", "FastAPI"],
+      "imageUrl": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "githubUrl": "https://github.com/example/social-analytics",
+      "liveUrl": "https://example-social.com",
+      "featured": false,
+      "tags": ["React", "D3.js", "Python", "FastAPI", "Analytics"]
+    },
+    {
+      "id": 5,
+      "title": "Fitness Tracking App",
+      "description": "Mobile-first fitness tracking application with workout planning and progress monitoring.",
+      "category": "mobile",
+      "technologies": ["React Native", "Firebase", "Redux", "Expo"],
+      "imageUrl": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "githubUrl": "https://github.com/example/fitness-tracker",
+      "liveUrl": "https://example-fitness.com",
+      "featured": false,
+      "tags": ["React Native", "Firebase", "Redux", "Expo", "Mobile"]
+    },
+    {
+      "id": 6,
+      "title": "Online Learning Platform",
+      "description": "Educational platform with course management, video streaming, and interactive learning features.",
+      "category": "full-stack",
+      "technologies": ["Angular", "NestJS", "MySQL", "Vimeo"],
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
+      "githubUrl": "https://github.com/example/learning-platform",
+      "liveUrl": "https://example-learning.com",
+      "featured": true,
+      "tags": ["Angular", "NestJS", "MySQL", "Vimeo", "Education"]
+    }
+  ]
+}

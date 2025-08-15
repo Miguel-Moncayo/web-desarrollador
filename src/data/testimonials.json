@@ -1,0 +1,76 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Sarah Johnson",
+      "role": "CEO",
+      "company": "TechStart Inc.",
+      "content": "Working with this developer was an absolute pleasure. They delivered a high-quality, responsive website that exceeded our expectations. Their attention to detail and technical expertise is impressive.",
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+      "rating": 5,
+      "project": "E-commerce Platform",
+      "date": "2024-01-15",
+      "verified": true
+    },
+    {
+      "id": 2,
+      "name": "Michael Chen",
+      "role": "Product Manager",
+      "company": "InnovateCo",
+      "content": "The developer's frontend skills are exceptional. They created a beautiful, intuitive user interface that our customers love. Their ability to translate our vision into a functional product is remarkable.",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+      "rating": 5,
+      "project": "Task Management App",
+      "date": "2024-02-20",
+      "verified": true
+    },
+    {
+      "id": 3,
+      "name": "Emily Rodriguez",
+      "role": "Founder",
+      "company": "Creative Solutions",
+      "content": "I've worked with many developers, but few have the combination of technical skill and creativity that this developer brings to every project. They're a true full-stack specialist who delivers results.",
+      "avatar": "https://randomuser.me/api/portraits/women/68.jpg",
+      "rating": 5,
+      "project": "Real Estate Dashboard",
+      "date": "2024-03-10",
+      "verified": true
+    },
+    {
+      "id": 4,
+      "name": "David Kim",
+      "role": "CTO",
+      "company": "DataFlow Analytics",
+      "content": "Outstanding work on our analytics dashboard. The developer implemented complex data visualizations with D3.js and created a seamless user experience. Highly recommended for any frontend project.",
+      "avatar": "https://randomuser.me/api/portraits/men/75.jpg",
+      "rating": 5,
+      "project": "Social Media Analytics",
+      "date": "2024-04-05",
+      "verified": true
+    },
+    {
+      "id": 5,
+      "name": "Lisa Thompson",
+      "role": "Marketing Director",
+      "company": "FitLife Studios",
+      "content": "The fitness tracking app they built for us is fantastic. Great attention to UX/UI design and smooth performance across all devices. The developer really understands mobile-first development.",
+      "avatar": "https://randomuser.me/api/portraits/women/28.jpg",
+      "rating": 5,
+      "project": "Fitness Tracking App",
+      "date": "2024-05-12",
+      "verified": true
+    },
+    {
+      "id": 6,
+      "name": "James Wilson",
+      "role": "Head of Education",
+      "company": "EduTech Academy",
+      "content": "Our online learning platform has never been better. The developer implemented video streaming, user authentication, and a beautiful interface. Students and teachers love the new system.",
+      "avatar": "https://randomuser.me/api/portraits/men/55.jpg",
+      "rating": 5,
+      "project": "Online Learning Platform",
+      "date": "2024-06-18",
+      "verified": true
+    }
+  ]
+}
